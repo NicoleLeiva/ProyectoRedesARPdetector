@@ -1,0 +1,47 @@
+==================================================
+        REPORTE DE ANÁLISIS DE TRÁFICO ARP
+==================================================
+
+Fecha de generación: 2026-06-17 15:20:09
+
+Resumen
+--------------------------------------------------
+Cantidad total de paquetes ARP analizados : 8
+Cantidad de alertas detectadas            : 2
+Cantidad de asociaciones IP-MAC registradas: 7
+
+Alerta #1
+--------------------------------------------------
+Tipo de alerta: Posible ARP Spoofing
+
+Descripción:
+Se detectó un cambio en la asociación entre una dirección IP y una dirección MAC.
+
+Detalles:
+- IP afectada: 192.168.1.1
+- MAC anterior: BB:BB:BB:BB:BB:BB
+- MAC nueva: CC:CC:CC:CC:CC:CC
+
+Alerta #2
+--------------------------------------------------
+Tipo de alerta: ARP Reply sospechoso
+
+Descripción:
+Se recibió una respuesta ARP sin haber registrado una solicitud previa para esa dirección.
+
+Detalles:
+- IP origen de la respuesta: 192.168.1.99
+
+Tabla IP-MAC registrada
+--------------------------------------------------
+192.168.1.10 -> AA:AA:AA:AA:AA:AA
+192.168.1.1 -> BB:BB:BB:BB:BB:BB
+192.168.1.20 -> DD:DD:DD:DD:DD:DD
+192.168.1.21 -> EE:EE:EE:EE:EE:EE
+192.168.1.22 -> FF:FF:FF:FF:FF:FF
+192.168.1.23 -> 11:11:11:11:11:11
+192.168.1.99 -> 99:99:99:99:99:99
+
+==================================================
+Fin del reporte
+==================================================

@@ -1,0 +1,14 @@
+REPORTE EXPLICADO POR IA
+========================
+
+estado de la red: Advertencia
+
+Resumen: Se detectaron 8 paquetes ARP de origen desconocido, con 7 disposit
+dispositivos identificados.  Dos alertas fueron generadas por el detector A
+ARP: una relacionada con posibles ataques de Spoofing y otra con sospecha d
+de "ARP Reply." 
+
+
+Recomendaciones:  Es recomendable investigar las direcciones MAC sospechada
+sospechadas y analizar las firmas de IP para identificar los autores del tr
+tráfico que desencadenaron estas alertas.
