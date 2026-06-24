@@ -246,4 +246,4 @@ La interfaz (`templates/index.html`) muestra:
 
 - Un encabezado con el **estado general de la red** (🟢 Red Normal / 🔴 Riesgo Detectado), determinado en `app.py` a partir del contenido de `alertas.txt`.
 - Una tarjeta con el **reporte técnico** completo (contenido íntegro de `alertas.txt`).
-- Una tarjeta con el **reporte explicado por IA** (contenido íntegro de `reporte_ia.txt`), generado localmente con `gemma3:1b`
+- Una tarjeta con el **reporte explicado por IA** (contenido íntegro de `reporte_ia.txt`), generado localmente con `gemma3:1b`.
